@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Registro de Usuario</h2>
+<form action="{{ url_for('registro') }}" method="POST">
+  Usuario: <input type="text" name="usuario" required><br><br>
+  Contraseña: <input type="password" name="password" required><br><br>
+  Color favorito: <input type="color" name="color" value="#ffffff"><br><br>
+  <input type="submit" value="Registrar">
+</form>
+<br>
+<a href="{{ url_for('index') }}">Ir al login</a>
+{% endblock %}
